@@ -1,0 +1,208 @@
+*{
+	margin:0;
+	padding:0;
+}
+.solar{
+		height:990px;
+		width:100%;
+		/* background:red; */
+		position:relative;
+		top:0;
+		/* margin:1% 0% 0% 26%; */
+
+		
+}
+.solar1{
+		height:985px;
+		width:100%;
+		/* background:green; */
+		position:absolute;
+		top:0;
+		
+}
+.sol{
+		height:155px;
+		width:155px;
+		/* background:red; */
+		border-radius:100px;
+		position:relative;
+		top:40%;
+		left:45%;
+		 animation:rotate 10s infinite reverse linear;
+		
+}
+	@keyframes rotate{
+            to {
+					transform:rotate(0deg)
+            }
+
+            from {
+					transform:rotate(360deg)
+            }
+        }
+
+.solar2{
+		height:255px;
+		width:255px;
+		/* background:aqua; */
+		border:1px solid black;
+		border-radius:1000px;
+		position:absolute;
+		top:34.6%;
+		left:42.2%;
+		 animation:rotate 20s infinite reverse linear;
+		
+}
+@keyframes rotate{
+            to {
+					transform:rotate(0deg)
+            }
+
+            from {
+					transform:rotate(360deg)
+            }
+        }
+
+.solar3{
+		height:55px;
+		width:55px;
+		/* background:red; */
+		/* border:1px solid black; */
+		border-radius:1000px;
+		position:absolute;
+		top:34.6%;
+		left:87%;
+		
+}
+.solar4{
+		height:355px;
+		width:355px;
+		/* background:aqua; */
+		border:1px solid black;
+		border-radius:1000px;
+		position:absolute;
+		top:29.6%;
+		left:39.5%;
+		 animation:rotate 20s infinite reverse linear;
+		
+}
+@keyframes rotate{
+            to {
+					transform:rotate(0deg)
+            }
+
+            from {
+					transform:rotate(360deg)
+            }
+        }
+
+.solar5{
+		height:45px;
+		width:45px;
+		/* background:red; */
+		/* border:1px solid black; */
+		border-radius:1000px;
+		position:absolute;
+		top:20%;
+		left:86%;
+		
+}
+.solar6{
+		height:455px;
+		width:455px;
+		/* background:aqua; */
+		border:1px solid black;
+		border-radius:1000px;
+		position:absolute;
+		top:24.6%;
+		left:36.7%;
+		 animation:rotate 34s infinite reverse linear;
+		
+}
+@keyframes rotate{
+            to {
+					transform:rotate(0deg)
+            }
+
+            from {
+					transform:rotate(360deg)
+            }
+        }
+
+.solar7{
+		height:45px;
+		width:45px;
+		background:red;
+		/* border:1px solid black; */
+		border-radius:1000px;
+		position:absolute;
+		top:14%;
+		left:83%;
+		
+}
+.solar8{
+		height:595px;
+		width:595px;
+		/* background:aqua; */
+		border:1px solid black;
+		border-radius:1000px;
+		position:absolute;
+		top:18%;
+		left:32.9%;
+		 animation:rotate 26s infinite reverse linear;
+		
+}
+@keyframes rotate{
+            to {
+					transform:rotate(0deg)
+            }
+
+            from {
+					transform:rotate(360deg)
+            }
+        }
+
+.solar9{
+		height:65px;
+		width:65px;
+		background:red;
+		/* border:1px solid black; */
+		border-radius:1000px;
+		position:absolute;
+		top:14%;
+		left:83.5%;
+		
+}
+.solar10{
+		height:725px;
+		width:725px;
+		/* background:aqua; */
+		border:1px solid black;
+		border-radius:1000px;
+		position:absolute;
+		top:11.5%;
+		left:29.4%;
+		 animation:rotate 40s infinite reverse linear;
+		
+}
+@keyframes rotate{
+            to {
+					transform:rotate(0deg)
+            }
+
+            from {
+					transform:rotate(360deg)
+            }
+        }
+
+.solar11{
+		height:95px;
+		width:95px;
+		/* background:red; */
+		/* border:1px solid black; */
+		border-radius:1000px;
+		position:absolute;
+		top:10%;
+		left:81%;
+		
+}
